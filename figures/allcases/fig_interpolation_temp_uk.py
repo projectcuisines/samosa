@@ -158,6 +158,7 @@ if __name__ == '__main__':
     # ── Figure: one row per low-resolution model ────────────────────────────
     # low-res field | ExoCAM, ordinary | ExoCAM, universal | universal - ordinary
     fig, axs = plt.subplots( 2, 4, figsize=(12.9, 6.6) )
+    XMAX = 1500     # upper limit of the instellation axis, W/m2
     xv, yv = np.meshgrid( pn2, flux )
     levels = np.linspace( contourmin, contourmax, cinterval )
     dlevels = [ l for l in range( -60, 61, 5 ) if l ]     # K, zero omitted
@@ -218,8 +219,12 @@ if __name__ == '__main__':
     for ax in axs.flat:
         ax.tick_params( axis='both', labelsize=10 )
         ax.set_yscale( 'log' )
-        ax.set_xlim( [ max( flux*fluxscale ) + 50, min( flux*fluxscale ) - 50 ] )
-        ax.set_xticks( [ 2500, 2000, 1500, 1000, 500 ] )
+        # Truncated at 1500 W/m2 (user's request, 2026-10-19): ExoCAM's warmest
+        # stable case is Case 12 at 1500, and neither 1-D model is stable above
+        # 1421, so beyond it every panel is extrapolation. The kriging itself
+        # still runs on the full grid, so the printed numbers are unchanged.
+        ax.set_xlim( [ XMAX, min( flux*fluxscale ) - 50 ] )
+        ax.set_xticks( [ 1500, 1250, 1000, 750, 500 ] )
         ax.set_ylim( [ min( pn2 )*0.9, max( pn2 )*1.1 ] )
         ax.set_box_aspect( 1 )
         ax.apply_aspect()
