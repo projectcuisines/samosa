@@ -33,9 +33,9 @@ CONFIGS  = [ ( 'submitted',                    '--cloudir -46.68' ),
 
 def run( args ):
     out = tempfile.mkdtemp( prefix='hextor_cloud_' )
-    # The patched driver inverts SATCO2 for the CO2 frost point, which Case 10 reaches
+    # Case 10 reaches the CO2 frost point, so the driver needs the frostsat switch,
+    # which HEXTOR's SAMOSA namelist template turns on (added 2026-12-23)
     cmd = ( f'source /opt/intel/oneapi/setvars.sh >/dev/null 2>&1; cd {HEXTOR} && '
-            f'HEXTOR_DRIVER={HEXTOR}/samosa_h2ofix/driver_frostfix/fix/driver '
             f'python3 tools/run_samosa.py {BASE} {args} --outdir {out}' )
     subprocess.run( [ 'bash', '-c', cmd ], check=True, stdout=subprocess.DEVNULL )
     rows = list( csv.DictReader( open( os.path.join( out, 'samosa_summary.csv' ) ) ) )

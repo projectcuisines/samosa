@@ -34,8 +34,8 @@ ExoColumn: surface albedo 0.2911). The earlier output is in `old_h2o_tindex/`
 beside the new files in the archive. `output/` was regenerated for case16_stats,
 stats, spreadstats, check_inst, check_inst2 and hextor_cloud_tests; regstats,
 sumcheck and jets2 did not change. check_inst.py now skips HEXTOR's Cases 17-64,
-and hextor_cloud_tests.py needs the HEXTOR driver with the CO2 frost-point fix
-(its path is set in the script).
+and hextor_cloud_tests.py needs a HEXTOR driver with the `frostsat` switch (the
+CO2 frost-point fix, in `/models/hextor/model/driver.f` since that day).
 
 ## Manuscript statistics
 
