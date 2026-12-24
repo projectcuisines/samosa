@@ -83,14 +83,14 @@ lfric_pres1 = np.array( [ 0.70, 2.34, 0.55, 6.16, 0.70, 4.83, 0.10, 2.98, 1.44, 
 # Clear-sky by construction: HEXTOR has no
 # clouds, so these are surface-plus-Rayleigh albedos and sit well below the rest
 # of the ensemble wherever the surface is ice-free.
-hextor       = np.array( [ 19.96, 3.40, 12.92, 3.32, 21.80, 15.64, 6.49, 19.25, 3.79 ] )
+hextor       = np.array( [ 20.00, 3.32, 12.94, 3.27, 21.80, 16.32, 6.43, 19.30, 3.58 ] )
 hextor_flux1 = np.array( [ 500, 1200, 800, 1100, 400, 900, 900, 600, 1400 ] ) / fluxscale
 hextor_pres1 = np.array( [ 0.70, 2.34, 6.16, 0.70, 4.83, 0.10, 1.44, 0.43, 10.00 ] )
 
 # ExoColumn, cases 1, 4, 8, 9, 10, 11, 14, 15. Cloud-free, but its fixed surface
-# albedo of 0.2736 stands in for the shortwave effect of clouds, so unlike
+# albedo of 0.2911 stands in for the shortwave effect of clouds, so unlike
 # HEXTOR its albedo lands inside the range spanned by the GCMs.
-exocolumn       = np.array( [ 26.01, 15.51, 23.11, 19.68, 27.26, 23.95, 21.97, 25.53 ] )
+exocolumn       = np.array( [ 27.66, 15.78, 24.23, 20.91, 28.78, 25.58, 23.26, 27.20 ] )
 exocolumn_flux1 = np.array( [ 500, 1200, 800, 1100, 400, 900, 900, 600 ] ) / fluxscale
 exocolumn_pres1 = np.array( [ 0.70, 2.34, 6.16, 0.70, 4.83, 0.10, 1.44, 0.43 ] )
 
@@ -230,7 +230,7 @@ ANISO = {
     'PlaHab':       4,
     'LFRic':        3,
     'HEXTOR':       3,
-    'ExoColumn':    5,
+    'ExoColumn':    4,
     'UM':           50,
     'CLERO-UM':     4,
     'CLERO-ExoCAM': 1,

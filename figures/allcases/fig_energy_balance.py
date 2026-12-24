@@ -60,8 +60,8 @@ imbalance = {
     'Generic PCM': np.array( [ 16.81, -23.95, -36.01,   1.83, -24.56, -31.78, -20.63,   2.18,   3.27,  19.66,  13.26, -12.10, -28.24,   2.41,   7.70, -10.70 ] ),
     'LFRic':       np.array( [  0.66,    nan,    nan,  -0.37,    nan,    nan,  29.09,  -1.28,  -0.12,  -1.65,   2.12,  -0.11,    nan,  -0.33,   0.98,   0.16 ] ),
     'PlaHab':      np.array( [ -0.19,    nan,    nan,   0.76,  -0.54,    nan,  -0.57,   2.04,   1.06,  -9.65,  -0.48,  -0.50,  -0.36,   2.79,  -0.07,  -0.42 ] ),
-    'HEXTOR':      np.array( [ -0.50,    nan,    nan,  -0.74,    nan,    nan,    nan,  -0.64,  -0.72,  -0.51,  -0.62,    nan,    nan,  -0.66,  -0.50,  -0.70 ] ),
-    'ExoColumn':   np.array( [ -0.05,    nan,    nan,  -0.29,    nan,    nan,    nan,   0.06,  -0.20,   0.11,  -0.04,    nan,    nan,  -0.21,  -0.15,    nan ] ),
+    'HEXTOR':      np.array( [ -0.50,    nan,    nan,  -0.74,    nan,    nan,    nan,  -0.64,  -0.72,  -0.10,  -0.61,    nan,    nan,  -0.66,  -0.50,  -0.70 ] ),
+    'ExoColumn':   np.array( [ -0.05,    nan,    nan,   0.14,    nan,    nan,    nan,   0.06,  -0.09,   0.10,  -0.00,    nan,    nan,  -0.24,  -0.14,    nan ] ),
     'UM':          np.array( [  0.86,    nan,    nan,  -0.13,    nan,    nan,    nan,   0.15,   0.04,   0.05,   1.62,    nan,    nan,  -0.20,   1.39,  -0.10 ] ),
     'CLERO-UM':     np.array( [  1.05,  -0.16,    nan,  -0.08,   0.20,  -0.18,   0.03,  -0.04,   0.09,   0.19,   0.47,   0.00,    nan,  -0.06,   1.07,  -0.07 ] ),
     'CLERO-ExoCAM': np.array( [  1.26,  -0.36,    nan,   0.48,   0.24,  -0.27,   0.20,   0.79,   0.48,   0.89,   0.36,   0.14,    nan,   0.50,   1.24,  -0.16 ] ),
@@ -136,7 +136,7 @@ style = {
 # with data there puts the global mean below 273.16 K, 'warm' if every model
 # puts it above, and 'mixed' if they disagree on the sign.
 # Case 9 was 'mixed' while HEXTOR put it at 278.2 K, and is 'frozen' again since
-# HEXTOR's RH 0.8 resubmission (2026-09-16) brought it to 267.9 K. The UM
+# HEXTOR's RH 0.8 resubmission (2026-09-16) brought it to 267.9 K (268.4 K since 2026-12-23). The UM
 # (2026-10-09) changes no case. CLERO, an emulator, is left out of the rule, as
 # it is out of every ensemble statistic. Re-run the
 # sample-point cross-check against fig_summary.py after any resubmission.

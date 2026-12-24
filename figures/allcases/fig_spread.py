@@ -54,8 +54,8 @@ ts_pcm     = np.array( [ 210.9195445942203, 286.7294656230531, 246.7673065764721
                          266.5987224285321, 210.69131033681012, 246.04296230476365,
                          217.2519558970929 ] )
 ts_lfric   = np.array( [ 195.37, 251.48, 400.52, 231.83, 241.35, 197.81, 227.52, 333.20, 228.84, 203.64, 361.70 ] )
-ts_hextor  = np.array( [ 173.10, 292.22, 224.40, 267.86, 152.42, 225.52, 241.46, 188.62, 376.07 ] )
-ts_exocolumn = np.array( [ 206.98, 293.26, 248.49, 269.66, 201.36, 242.60, 251.63, 216.92 ] )
+ts_hextor  = np.array( [ 171.70, 293.92, 223.92, 268.45, 151.03, 224.26, 241.50, 187.48, 382.01 ] )
+ts_exocolumn = np.array( [ 205.76, 296.10, 248.02, 269.39, 200.28, 241.34, 251.02, 215.65 ] )
 
 ts_exocam_mask  = ts_exocam  != runawaytemp
 ts_rocke3d_mask = ts_rocke3d != runawaytemp
@@ -113,8 +113,8 @@ al_rocke3d   = np.array( [ 23.08, runaway_al, runaway_al, 31.56, 39.86, runaway_
 al_plahab    = np.array( [ 19.11, runaway_al, runaway_al, 33.03, 33.02, runaway_al, 34.90, 29.62, 30.82, 0.89, 23.80, 35.51, 34.85, 31.12, 19.93, 35.54 ] )
 al_pcm       = np.array( [ 25.57, 14.42, 22.69, 17.72, 28.53, 19.54, 21.31 ] )
 al_lfric     = np.array( [ 26.03, 35.74, 3.44, 33.84, 34.16, 23.99, 30.39, 23.22, 34.41, 28.25, 21.35 ] )
-al_hextor    = np.array( [ 19.96, 3.40, 12.92, 3.32, 21.80, 15.64, 6.49, 19.25, 3.79 ] )
-al_exocolumn = np.array( [ 26.01, 15.51, 23.11, 19.68, 27.26, 23.95, 21.97, 25.53 ] )
+al_hextor    = np.array( [ 20.00, 3.32, 12.94, 3.27, 21.80, 16.32, 6.43, 19.30, 3.58 ] )
+al_exocolumn = np.array( [ 27.66, 15.78, 24.23, 20.91, 28.78, 25.58, 23.26, 27.20 ] )
 
 al_exocam_mask  = al_exocam  != runaway_al
 al_rocke3d_mask = al_rocke3d != runaway_al
@@ -132,7 +132,7 @@ pcm_in_main   = np.array( [ any( np.isclose( f, pcm_flux1   ) & np.isclose( p, p
 lfric_in_main = np.array( [ any( np.isclose( f, lfric_flux1 ) & np.isclose( p, lfric_pres1 ) ) for f, p in zip( flux1, pres1 ) ] )
 
 # Number of models with valid data at each of the 16 QMC sample points
-wv_exocolumn = np.array( [ 0.00248419, 23.5491, 0.418244, 3.59523, 0.00097159, 0.199347, 0.591193, 0.0102235 ] )
+wv_exocolumn = np.array( [ 0.00207664, 27.6066, 0.398823, 3.26879, 0.000801642, 0.160744, 0.554754, 0.00861725 ] )
 
 exocolumn_in_main = np.array( [ any( np.isclose( f, exocolumn_flux1 ) & np.isclose( p, exocolumn_pres1 ) ) for f, p in zip( flux1, pres1 ) ] )
 
@@ -187,7 +187,7 @@ ANISO_WV = { 'ExoPlaSim': 3,  'ExoCAM': 10, 'ROCKE-3D': 7,
 ANISO_CF = { 'ExoPlaSim': 1,  'ExoCAM': 1,  'ROCKE-3D': 3, 'PlaHab': 7,
              'Generic PCM': 1, 'LFRic': 1 }
 ANISO_AL = { 'ExoPlaSim': 1.5, 'ExoCAM': 15, 'ROCKE-3D': 1.5, 'PlaHab': 4,
-             'Generic PCM': 5, 'LFRic': 3,  'HEXTOR': 3, 'ExoColumn': 5,
+             'Generic PCM': 5, 'LFRic': 3,  'HEXTOR': 3, 'ExoColumn': 4,
              'UM': 50 }
 
 # Every variogram is linear except ExoCAM's albedo, which is spherical as in

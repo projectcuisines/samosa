@@ -52,7 +52,7 @@ lfric_pres1 = np.array( [ 0.70, 2.34, 0.55, 6.16, 0.70, 4.83, 0.10, 2.98, 1.44, 
 
 # ExoColumn, cases 1, 4, 8, 9, 10, 11, 14, 15 (kg m^-2). It carries a vertical
 # coordinate and prognostic water vapour, so unlike HEXTOR it reports a column.
-exocolumn       = np.array( [ 0.00248419, 23.5491, 0.418244, 3.59523, 0.00097159, 0.199347, 0.591193, 0.0102235 ] )
+exocolumn       = np.array( [ 0.00207664, 27.6066, 0.398823, 3.26879, 0.000801642, 0.160744, 0.554754, 0.00861725 ] )
 exocolumn_flux1 = np.array( [ 500, 1200, 800, 1100, 400, 900, 900, 600 ] ) / fluxscale
 exocolumn_pres1 = np.array( [ 0.70, 2.34, 6.16, 0.70, 4.83, 0.10, 1.44, 0.43 ] )
 

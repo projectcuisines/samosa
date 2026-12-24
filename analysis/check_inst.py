@@ -80,8 +80,11 @@ for f in sorted(glob.glob(f'{D}/lfric/lfric_samosa_case??.nc')):
         f"title='{d.title}'  max sw_net_toa={snet_max:.1f} ({snet_max/S_P[n-1]:.3f} of S_prot)")
 
 # HEXTOR: namelist solarcon/pg0 for all 16, .dat table, belt incident flux
-for f in sorted(glob.glob('/models/hextor/samosa/case_??_warm/input.nml')):
-    n = int(re.search(r'case_(\d+)_', f).group(1)); txt = open(f).read()
+for f in sorted(glob.glob('/models/hextor/samosa_h2ofix/case_??_warm/input.nml')):
+    n = int(re.search(r'case_(\d+)_', f).group(1))
+    if n > 16:
+        continue      # the rerun folder holds all 64 cases
+    txt = open(f).read()
     sc = float(re.search(r'^\s*solarcon\s*=\s*([0-9.]+)', txt, re.M).group(1))
     pg = float(re.search(r'^\s*pg0\s*=\s*([0-9.]+)', txt, re.M).group(1))
     cold = open(f.replace('_warm','_cold')).read()
@@ -99,9 +102,9 @@ for f in sorted(glob.glob(f'{D}/hextor/zonal_output_HEXTOR_case??.dat')):
     add('HEXTOR', n, 'belts 4*<ASR/(1-alb)>', 4*np.sum(inc*w)/np.sum(w))
 
 # ExoColumn: .dat table, run-dir namelist, TOA SWDN and ps from the output file
-for n, r in sorted(dat_table(f'{D}/exocolumn/global_output_ExoColumn_a2736.dat').items()):
+for n, r in sorted(dat_table(f'{D}/exocolumn/global_output_ExoColumn_a2911.dat').items()):
     add('ExoColumn', n, '.dat table', r['Inst'], r['Pres'])
-for dd in sorted(glob.glob('/hugespace/local/research/exocolumn_samosa/cases/a2736/case??')):
+for dd in sorted(glob.glob('/hugespace/local/research/exocolumn_samosa/cases/h2ofix_a2911/case??')):
     n = int(dd[-2:])
     if n > 16:
         continue      # Cases 17-64 are checked by figures/allcases/fig_interpolation_temp_1d.py

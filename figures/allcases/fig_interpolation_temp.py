@@ -54,19 +54,20 @@ lfric       = np.array( [ 195.37, 251.48, 400.52, 231.83, 241.35, 197.81, 227.52
 lfric_flux1 = np.array( [ 500, 1200, 1600, 800, 1100, 400, 900, 1500, 900, 600, 1400 ] ) / fluxscale
 lfric_pres1 = np.array( [ 0.70, 2.34, 0.55, 6.16, 0.70, 4.83, 0.10, 2.98, 1.44, 0.43, 10.00 ] )
 
-# HEXTOR, cases 1, 4, 8, 9, 10, 11, 14, 15, 16, from its RH 0.8 resubmission
-# (2026-09-16). The other seven are runaways beyond the radiative lookup table.
-# Case 16 was treated as a runaway at 465.18 K, above the table and ~100 K over
-# every other model; it is now 376.07 K, inside the table and 14 K above the
-# warmest other model, though its day side is still near the runaway plateau of
-# the outgoing longwave and the archive README calls it less certain.
-hextor       = np.array( [ 173.10, 292.22, 224.40, 267.86, 152.42, 225.52, 241.46, 188.62, 376.07 ] )
+# HEXTOR, cases 1, 4, 8, 9, 10, 11, 14, 15, 16, from the rerun of
+# 2026-12-23 on ExoRT's corrected H2O table (D = 2.48, cloud term -46.68 W/m2).
+# The other seven are runaways beyond the radiative lookup table. Case 16 is
+# inside the table and ~20 K above the warmest other model, though its day side
+# is still near the runaway plateau of the outgoing longwave and the archive
+# README calls it less certain. Case 10 has two belts at the CO2 frost point.
+hextor       = np.array( [ 171.70, 293.92, 223.92, 268.45, 151.03, 224.26, 241.50, 187.48, 382.01 ] )
 hextor_flux1 = np.array( [ 500, 1200, 800, 1100, 400, 900, 900, 600, 1400 ] ) / fluxscale
 hextor_pres1 = np.array( [ 0.70, 2.34, 6.16, 0.70, 4.83, 0.10, 1.44, 0.43, 10.00 ] )
 
 # ExoColumn, cases 1, 4, 8, 9, 10, 11, 14, 15. The other eight are incipient
 # runaways: no steady state exists at that (S, p), so the RCE loop never closes.
-exocolumn       = np.array( [ 206.98, 293.26, 248.49, 269.66, 201.36, 242.60, 251.63, 216.92 ] )
+# Rerun 2026-12-23 on ExoRT's corrected H2O table, surface albedo 0.2911.
+exocolumn       = np.array( [ 205.76, 296.10, 248.02, 269.39, 200.28, 241.34, 251.02, 215.65 ] )
 exocolumn_flux1 = np.array( [ 500, 1200, 800, 1100, 400, 900, 900, 600 ] ) / fluxscale
 exocolumn_pres1 = np.array( [ 0.70, 2.34, 6.16, 0.70, 4.83, 0.10, 1.44, 0.43 ] )
 

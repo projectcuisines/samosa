@@ -29,7 +29,7 @@ Per-model sources:
                Tmax/Tmin columns rather than reduced from a map. They are
                substellar and antistellar belt means, which is the closest
                available analogue to the GCM field extrema.
-  ExoColumn    exocolumn/global_output_ExoColumn_a2736.dat. A single globally
+  ExoColumn    exocolumn/global_output_ExoColumn_a2911.dat. A single globally
                averaged column with no horizontal dimension, so Tmax = Tmin =
                Tglob by construction and the frozen / partly frozen / ice-free
                classification below can only ever return the two extremes for
@@ -85,8 +85,8 @@ REF = {
  'Generic PCM': { 1:210.92, 4:286.73, 8:246.77, 9:266.60, 10:210.69, 14:246.04, 15:217.25 },
  'LFRic':     { 1:195.37, 4:251.48, 7:400.52, 8:231.83, 9:241.35, 10:197.81, 11:227.52, 12:333.20,
                 14:228.84, 15:203.64, 16:361.70 },
- 'HEXTOR':    { 1:173.10, 4:292.22, 8:224.40, 9:267.86, 10:152.42, 11:225.52, 14:241.46, 15:188.62, 16:376.07 },
- 'ExoColumn': { 1:206.98, 4:293.26, 8:248.49, 9:269.66, 10:201.36, 11:242.60, 14:251.63, 15:216.92 },
+ 'HEXTOR':    { 1:171.70, 4:293.92, 8:223.92, 9:268.45, 10:151.03, 11:224.26, 14:241.50, 15:187.48, 16:382.01 },
+ 'ExoColumn': { 1:205.76, 4:296.10, 8:248.02, 9:269.39, 10:200.28, 11:241.34, 14:251.02, 15:215.65 },
  'UM':        { 1:191.67, 4:260.62, 8:224.27, 9:253.33, 10:192.59, 11:228.14, 14:232.28, 15:201.97, 16:286.49 },
  'CLERO-UM':     { 1:191.04, 2:335.66, 4:260.32, 5:280.23, 6:335.21, 7:294.53, 8:225.00, 9:253.42,
                    10:189.64, 11:227.84, 12:295.62, 14:233.13, 15:201.74, 16:289.68 },
@@ -180,7 +180,7 @@ def read_clero( cfg ):
 
 def read_exocolumn( case ):
     """ExoColumn is one column: Tglob, Tmax and Tmin are the same number."""
-    for line in open( f'{ROOT}/exocolumn/global_output_ExoColumn_a2736.dat' ):
+    for line in open( f'{ROOT}/exocolumn/global_output_ExoColumn_a2911.dat' ):
         if line.startswith( '#' ) or not line.strip():
             continue
         c = line.split()

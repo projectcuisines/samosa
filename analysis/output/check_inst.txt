@@ -131,15 +131,15 @@ HEXTOR         11 .dat table                        900    900.00    0.00     0.
 HEXTOR         14 .dat table                        900    900.00    0.00     1.44   1.4400   1.0000  Fsdn*4=903.44
 HEXTOR         15 .dat table                        600    600.00    0.00     0.43   0.4300   1.0000  Fsdn*4=602.29
 HEXTOR         16 .dat table                       1400   1400.00    0.00    10.00  10.0000   1.0000  Fsdn*4=1405.35
-HEXTOR          1 belts 4*<ASR/(1-alb)>             500    501.90    0.38     0.70        -           
-HEXTOR          4 belts 4*<ASR/(1-alb)>            1200   1204.73    0.39     2.34        -           
-HEXTOR          8 belts 4*<ASR/(1-alb)>             800    802.97    0.37     6.16        -           
-HEXTOR          9 belts 4*<ASR/(1-alb)>            1100   1104.05    0.37     0.70        -           
+HEXTOR          1 belts 4*<ASR/(1-alb)>             500    501.93    0.39     0.70        -           
+HEXTOR          4 belts 4*<ASR/(1-alb)>            1200   1204.56    0.38     2.34        -           
+HEXTOR          8 belts 4*<ASR/(1-alb)>             800    802.96    0.37     6.16        -           
+HEXTOR          9 belts 4*<ASR/(1-alb)>            1100   1104.28    0.39     0.70        -           
 HEXTOR         10 belts 4*<ASR/(1-alb)>             400    401.44    0.36     4.83        -           
-HEXTOR         11 belts 4*<ASR/(1-alb)>             900    903.51    0.39     0.10        -           
-HEXTOR         14 belts 4*<ASR/(1-alb)>             900    903.51    0.39     1.44        -           
-HEXTOR         15 belts 4*<ASR/(1-alb)>             600    602.27    0.38     0.43        -           
-HEXTOR         16 belts 4*<ASR/(1-alb)>            1400   1405.18    0.37    10.00        -           
+HEXTOR         11 belts 4*<ASR/(1-alb)>             900    903.42    0.38     0.10        -           
+HEXTOR         14 belts 4*<ASR/(1-alb)>             900    903.32    0.37     1.44        -           
+HEXTOR         15 belts 4*<ASR/(1-alb)>             600    602.26    0.38     0.43        -           
+HEXTOR         16 belts 4*<ASR/(1-alb)>            1400   1405.20    0.37    10.00        -           
 ExoColumn       1 .dat table                        500    500.00    0.00     0.70   0.7000   1.0000  
 ExoColumn       4 .dat table                       1200   1200.00    0.00     2.34   2.3400   1.0000  
 ExoColumn       8 .dat table                        800    800.00    0.00     6.16   6.1600   1.0000  
@@ -151,17 +151,16 @@ ExoColumn      15 .dat table                        600    600.00    0.00     0.
 ExoColumn       1 nml 1360/msdist, ps               500    500.00   -0.00     0.70   0.7004   1.0006  
 ExoColumn       1 out 4*SWDN[top], ps               500    499.90   -0.02     0.70   0.7358   1.0511  
 ExoColumn       2 nml 1360/msdist, ps              1900   1900.00    0.00     7.85   7.8504   1.0001  
-ExoColumn       2 out 4*SWDN[top], ps              1900   1895.35   -0.24     7.85   7.8858   1.0046  
+ExoColumn       2 out 4*SWDN[top], ps              1900   1897.01   -0.16     7.85   7.8858   1.0046  
 ExoColumn       3 nml 1360/msdist, ps              2400   2400.00   -0.00     0.21   0.2104   1.0019  
 ExoColumn       3 out 4*SWDN[top], ps              2400   2389.39   -0.44     0.21   0.2458   1.1703   <<p
 ExoColumn       4 nml 1360/msdist, ps              1200   1200.00    0.00     2.34   2.3404   1.0002  
 ExoColumn       4 out 4*SWDN[top], ps              1200   1199.73   -0.02     2.34   2.3758   1.0153  
 ExoColumn       5 nml 1360/msdist, ps              1500   1500.00   -0.00     0.16   0.1604   1.0025  
-ExoColumn       5 out 4*SWDN[top], ps              1500   1496.51   -0.23     0.16   0.1958   1.2235   <<p
+ExoColumn       5 out 4*SWDN[top], ps              1500   1497.10   -0.19     0.16   0.1958   1.2235   <<p
 ExoColumn       6 nml 1360/msdist, ps              2100   2100.00   -0.00     1.83   1.8304   1.0002  
-ExoColumn       6 out 4*SWDN[top], ps              2100   2096.42   -0.17     1.83   1.8658   1.0195  
 ExoColumn       7 nml 1360/msdist, ps              1600   1600.00    0.00     0.55   0.5504   1.0007  
-ExoColumn       7 out 4*SWDN[top], ps              1600   1598.37   -0.10     0.55   0.5858   1.0650  
+ExoColumn       7 out 4*SWDN[top], ps              1600   1598.60   -0.09     0.55   0.5858   1.0650  
 ExoColumn       8 nml 1360/msdist, ps               800    800.00    0.00     6.16   6.1604   1.0001  
 ExoColumn       8 out 4*SWDN[top], ps               800    799.81   -0.02     6.16   6.1958   1.0058  
 ExoColumn       9 nml 1360/msdist, ps              1100   1100.00   -0.00     0.70   0.7004   1.0006  
@@ -169,17 +168,17 @@ ExoColumn       9 out 4*SWDN[top], ps              1100   1099.74   -0.02     0.
 ExoColumn      10 nml 1360/msdist, ps               400    400.00    0.00     4.83   4.8304   1.0001  
 ExoColumn      10 out 4*SWDN[top], ps               400    399.91   -0.02     4.83   4.8658   1.0074  
 ExoColumn      11 nml 1360/msdist, ps               900    900.00    0.00     0.10   0.1004   1.0040  
-ExoColumn      11 out 4*SWDN[top], ps               900    899.62   -0.04     0.10   0.1358   1.3577   <<p
+ExoColumn      11 out 4*SWDN[top], ps               900    899.63   -0.04     0.10   0.1358   1.3577   <<p
 ExoColumn      12 nml 1360/msdist, ps              1500   1500.00   -0.00     2.98   2.9804   1.0001  
-ExoColumn      12 out 4*SWDN[top], ps              1500   1499.19   -0.05     2.98   3.0158   1.0120  
+ExoColumn      12 out 4*SWDN[top], ps              1500   1499.23   -0.05     2.98   3.0158   1.0120  
 ExoColumn      13 nml 1360/msdist, ps              1600   1600.00    0.00     0.16   0.1604   1.0025  
-ExoColumn      13 out 4*SWDN[top], ps              1600   1596.36   -0.23     0.16   0.1958   1.2235   <<p
+ExoColumn      13 out 4*SWDN[top], ps              1600   1596.44   -0.22     0.16   0.1958   1.2235   <<p
 ExoColumn      14 nml 1360/msdist, ps               900    900.00    0.00     1.44   1.4404   1.0003  
 ExoColumn      14 out 4*SWDN[top], ps               900    899.82   -0.02     1.44   1.4758   1.0248  
 ExoColumn      15 nml 1360/msdist, ps               600    600.00   -0.00     0.43   0.4304   1.0009  
 ExoColumn      15 out 4*SWDN[top], ps               600    599.86   -0.02     0.43   0.4658   1.0832  
 ExoColumn      16 nml 1360/msdist, ps              1400   1400.00    0.00    10.00  10.0004   1.0000  
-ExoColumn      16 out 4*SWDN[top], ps              1400   1399.52   -0.03    10.00  10.0358   1.0036  
+ExoColumn      16 out 4*SWDN[top], ps              1400   1399.55   -0.03    10.00  10.0358   1.0036  
 PlaHab          1 .dat                              500    500.00   -0.00     0.70   0.7000   1.0000  
 PlaHab         10 .dat                              400    400.00    0.00     4.83   4.8300   1.0000  
 PlaHab         11 .dat                              900    900.00    0.00     0.10   0.1000   1.0000  

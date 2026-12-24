@@ -210,7 +210,13 @@ if __name__ == '__main__':
         dc = ax.contour( yv*fluxscale, xv, z_uk - z_ok, levels=dlevels, linewidths=1.0,
                          colors=[ 'tab:blue' if l < 0 else 'tab:red' for l in dlevels ],
                          linestyles=[ '--' if l < 0 else '-' for l in dlevels ] )
-        ax.clabel( dc, fmt='%+d', fontsize=9, inline_spacing=2 )
+        inside = yv*fluxscale <= XMAX
+        if np.abs( z_uk - z_ok )[ inside ].max() < 5:
+            # No contour to draw (ExoColumn's drift since its 2026-12-23 rerun)
+            ax.text( 0.04, 0.42, 'within\n±5 K', transform=ax.transAxes,
+                     ha='left', va='center', fontsize=10 )
+        else:
+            ax.clabel( dc, fmt='%+d', fontsize=9, inline_spacing=2 )
         markers( ax, lc, LOWRES[ name ], c=False, model=name ); markers( ax, ec, EXOCAM, c=False )
         ax.set_title( 'Universal − ordinary', fontsize=12 )
 
@@ -224,7 +230,7 @@ if __name__ == '__main__':
         ax.set_yscale( 'log' )
         # Truncated just beyond the warmest stable case (user's request,
         # 2026-10-19): ExoCAM's is Case 12 at 1500, and neither 1-D model is
-        # stable above 1421, so the rest of the plane was empty extrapolation.
+        # stable above 1400, so the rest of the plane was empty extrapolation.
         # The kriging itself still runs on the full grid, so the printed
         # numbers are unchanged.
         ax.set_xlim( [ XMAX, min( flux*fluxscale ) - 50 ] )

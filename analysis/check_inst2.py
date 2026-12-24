@@ -47,8 +47,8 @@ for f in sorted(glob.glob('/models/data/samosa/lfric/lfric_samosa_case??.nc')):
     v = wmean(d['tot_col_m_v'][:], W); exc = p0 - (P_P[n-1]*1e5+40)
     print(f"LFRic      {n:4d} {S_P[n-1]:6d} {'-':>9} {'':6s}   {'-':>8}     | {P_P[n-1]:5.2f} {p0/1e5:7.4f} {exc:10.0f} {v:12.1f} {exc/v if v>1 else np.nan:9.2f}   txt Qmass={t[n].get('Qmass')}")
 # ExoColumn
-t = dat_table('/models/data/samosa/exocolumn/global_output_ExoColumn_a2736.dat')
+t = dat_table('/models/data/samosa/exocolumn/global_output_ExoColumn_a2911.dat')
 for n in sorted(t):
-    d = nc.Dataset(f'/hugespace/local/research/exocolumn_samosa/cases/a2736/case{n:02d}/iofiles/exocol_out.nc')
+    d = nc.Dataset(f'/hugespace/local/research/exocolumn_samosa/cases/h2ofix_a2911/case{n:02d}/iofiles/exocol_out.nc')
     ps = float(np.squeeze(d['ps'][:])); exc = ps - (P_P[n-1]*1e5+40); v = t[n]['Qmass']
     print(f"ExoColumn  {n:4d} {S_P[n-1]:6d} {4*float(d['SWDN'][0]):9.2f} {100*(4*float(d['SWDN'][0])/S_P[n-1]-1):6.2f}   {'-':>8}     | {P_P[n-1]:5.2f} {ps/1e5:7.4f} {exc:10.0f} {v:12.4f} {exc/v if v>1 else np.nan:9.2f}   dat Tglob={t[n]['Tglob']} out ts={float(np.squeeze(d['ts'][:])):.2f}")

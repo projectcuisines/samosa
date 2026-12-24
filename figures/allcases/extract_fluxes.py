@@ -39,7 +39,7 @@ Per-model sources and the traps in each:
   Generic PCM  genericpcm/OHT_off/case-N/samosa_gcm_output_case-N_OHT_off.dat
   LFRic        lfric/samosa_global_diagnostics_lfric_2026-09-10.txt
   HEXTOR       hextor/global_output_HEXTOR.dat
-  ExoColumn    exocolumn/global_output_ExoColumn_a2736.dat
+  ExoColumn    exocolumn/global_output_ExoColumn_a2911.dat
                All four are whitespace tables in the template column order.
                HEXTOR is a 1-D EBM: Qstrat, Qmass, Icethick, Cldliq, Cldice
                and Cldfrac are NaN by construction, so it contributes only to
@@ -214,7 +214,7 @@ data[ 'Generic PCM' ] = d
 
 data[ 'LFRic' ]  = read_table( f'{ROOT}/lfric/samosa_global_diagnostics_lfric_2026-09-10.txt' )
 data[ 'HEXTOR' ]    = read_table( f'{ROOT}/hextor/global_output_HEXTOR.dat' )
-data[ 'ExoColumn' ] = read_table( f'{ROOT}/exocolumn/global_output_ExoColumn_a2736.dat' )
+data[ 'ExoColumn' ] = read_table( f'{ROOT}/exocolumn/global_output_ExoColumn_a2911.dat' )
 
 data[ 'UM' ]        = read_table( f'{ROOT}/um/global_UM.dat' )
 

@@ -180,7 +180,7 @@ for c, s in ((1, 'sample1'), (4, 'sample4'), (16, 'sample16')):
 # latitude as theta = arccos(cos(lat) cos(L)); only on the equator does theta
 # equal |L|. HEXTOR is therefore averaged over the same meridian so that it is
 # the same quantity as the rest of the ensemble. The mapping matters: it puts
-# the Case 1 substellar value at 201.3 K rather than the 210.5 K of the belt
+# the Case 1 substellar value at 199.8 K rather than the 209.0 K of the belt
 # itself, because the substellar meridian reaches to both poles.
 #
 # The belt files were added to the archive on 2026-09-09, alongside a

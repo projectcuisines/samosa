@@ -27,6 +27,16 @@ throwaway scripts run on the selectcases figure scripts' panels; 100 hPa
 humidity reproduces the text with q interpolated linearly in log p, except
 ExoPlaSim, which needs log q.
 
+**2026-12-23: HEXTOR and ExoColumn on the corrected ExoRT table.** ExoRT commit
+3dd35ba fixed an H2O k-table that was offset by one 25 K step, so both 1-D models
+were recalibrated and rerun for all 64 cases (HEXTOR: D = 2.48, cloudir = -46.68;
+ExoColumn: surface albedo 0.2911). The earlier output is in `old_h2o_tindex/`
+beside the new files in the archive. `output/` was regenerated for case16_stats,
+stats, spreadstats, check_inst, check_inst2 and hextor_cloud_tests; regstats,
+sumcheck and jets2 did not change. check_inst.py now skips HEXTOR's Cases 17-64,
+and hextor_cloud_tests.py needs the HEXTOR driver with the CO2 frost-point fix
+(its path is set in the script).
+
 ## Manuscript statistics
 
 | Script | What it computes | Quoted in | Status 2026-09-22 |

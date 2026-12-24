@@ -69,14 +69,15 @@ CASES = {
 # Global mean surface temperature (K) of every stable case, by case number,
 # read from the SAMOSA archive. The _all64 tables hold the protocol's 64 cases;
 # their rows for Cases 1-16 are identical to the submitted 16-case tables that
-# fig_interpolation_temp.py was transcribed from. Both models were run on the
-# configuration of their submissions (see README_all64.txt in each folder).
-# Every case not listed ran away. ExoColumn Case 57 is accepted on the
-# protocol's stable-trend allowance (309.5 K for thousands of days, with
-# +1.4 W/m2 at the top of the atmosphere from a water-budget residual).
+# fig_interpolation_temp.py was transcribed from. Both models were rerun over all
+# 64 cases on 2026-12-23 with ExoRT's corrected H2O table (README_all64.txt).
+# Every case not listed ran away, except ExoColumn Case 57, which is marginal:
+# it nearly balances but is still warming slowly after 50000 days (388 K), so it
+# is left out and drawn with the runaways. It was steady at 309.5 K before the
+# H2O table was corrected.
 ARCHIVE = '/models/data/samosa'
 TABLES  = { 'HEXTOR':    f'{ARCHIVE}/hextor/global_output_HEXTOR_all64.dat',
-            'ExoColumn': f'{ARCHIVE}/exocolumn/global_output_ExoColumn_a2736_all64.dat' }
+            'ExoColumn': f'{ARCHIVE}/exocolumn/global_output_ExoColumn_a2911_all64.dat' }
 
 def read_tglob( path ):
     """{ case: Tglob } from a SAMOSA global output file, checking each row's

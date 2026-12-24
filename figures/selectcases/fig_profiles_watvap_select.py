@@ -271,7 +271,7 @@ P_lfric    = [_lfric1[4], _lfric4[4], _lfric16[4]]
 # The per-level output is not in /models/data/samosa, which holds only the
 # global-mean table, so it is read from the run directories.
 
-_d = '/hugespace/local/research/exocolumn_samosa/cases/a2736'
+_d = '/hugespace/local/research/exocolumn_samosa/cases/h2ofix_a2911'
 
 def read_exocolumn(case):
     with netCDF4.Dataset(f'{_d}/case{case:02d}/iofiles/exocol_out.nc') as ds:
